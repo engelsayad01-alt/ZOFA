@@ -1,0 +1,6 @@
+{
+  "name": "Z O F A - E R P",
+  "description": "A high-performance full-stack Point of Sale (POS) system with a luxurious soft-glass neumorphic design. Supports multi-language translation, thermal/PDF receipt printing, CSV exports, sales analytics, inventory warning alerts, and cashier/admin roles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

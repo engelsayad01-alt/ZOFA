@@ -1,0 +1,343 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "m",
+      "role": "admin",
+      "fullName": "مدير ببب (Admin)",
+      "password": "123",
+      "phone": "",
+      "avatar": "",
+      "permissions": {
+        "allowDashboard": true,
+        "allowPos": true,
+        "allowProducts": true,
+        "allowCustomers": true,
+        "allowExpenses": true,
+        "allowReports": true,
+        "allowSettings": true,
+        "allowUserManagement": true,
+        "allowDiscounts": true
+      }
+    },
+    {
+      "id": "2",
+      "username": "cashier",
+      "role": "cashier",
+      "fullName": "الكاشير (Cashier)",
+      "password": "password",
+      "phone": "",
+      "avatar": "",
+      "permissions": {
+        "allowDashboard": false,
+        "allowPos": true,
+        "allowProducts": false,
+        "allowCustomers": true,
+        "allowExpenses": false,
+        "allowReports": false,
+        "allowSettings": false,
+        "allowUserManagement": false,
+        "allowDiscounts": true
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "p_1781098221620_676",
+      "nameAr": "قهوة اسبريسو فاخرة ٢٥٠جرام",
+      "nameEn": "Premium Espresso Coffee 250g",
+      "price": 45,
+      "cost": 25,
+      "barcode": "628100110012",
+      "category": "مشروبات (Drinks)",
+      "quantity": 50,
+      "minQuantity": 10,
+      "image": ""
+    },
+    {
+      "id": "p_1781098221620_540",
+      "nameAr": "مياه معدنية طبيعية ٦٠٠مل",
+      "nameEn": "Natural Mineral Water 600ml",
+      "price": 1.5,
+      "cost": 0.5,
+      "barcode": "628100110029",
+      "category": "مشروبات (Drinks)",
+      "quantity": 120,
+      "minQuantity": 30,
+      "image": ""
+    },
+    {
+      "id": "p_1781098221620_477",
+      "nameAr": "شوكولاتة الحليب الفاخرة",
+      "nameEn": "Premium Milk Chocolate",
+      "price": 12,
+      "cost": 6,
+      "barcode": "628100110036",
+      "category": "حلويات (Sweets)",
+      "quantity": 7,
+      "minQuantity": 15,
+      "image": ""
+    },
+    {
+      "id": "p_1781098221620_754",
+      "nameAr": "شاحن هاتف ذكي سريع 20W",
+      "nameEn": "Smart Fast Charger 20W",
+      "price": 75,
+      "cost": 35,
+      "barcode": "628100110043",
+      "category": "إلكترونيات (Electronics)",
+      "quantity": 24,
+      "minQuantity": 5,
+      "image": ""
+    },
+    {
+      "id": "p_1781098221620_403",
+      "nameAr": "سماعة أذن بلوتوث لاسلكية",
+      "nameEn": "Wireless Bluetooth Earbuds",
+      "price": 150,
+      "cost": 80,
+      "barcode": "628100110050",
+      "category": "إلكترونيات (Electronics)",
+      "quantity": 12,
+      "minQuantity": 4,
+      "image": ""
+    },
+    {
+      "id": "p_1781098221620_869",
+      "nameAr": "حليب كامل الدسم عضوية ١ لتر",
+      "nameEn": "Organic Full Fat Milk 1L",
+      "price": 8.5,
+      "cost": 5,
+      "barcode": "628100110067",
+      "category": "ألبان (Dairy)",
+      "quantity": 4,
+      "minQuantity": 10,
+      "image": ""
+    }
+  ],
+  "invoices": [
+    {
+      "date": "2026-06-10T13:30:55.201Z",
+      "items": [
+        {
+          "productId": "p_1781098221620_754",
+          "nameAr": "شاحن هاتف ذكي سريع 20W",
+          "nameEn": "Smart Fast Charger 20W",
+          "price": 75,
+          "quantity": 1,
+          "discount": 0,
+          "taxAmount": 11.25,
+          "total": 86.25,
+          "isTaxExempt": false,
+          "taxRate": 15
+        },
+        {
+          "productId": "p_1781098221620_477",
+          "nameAr": "شوكولاتة الحليب الفاخرة",
+          "nameEn": "Premium Milk Chocolate",
+          "price": 12,
+          "quantity": 1,
+          "discount": 0,
+          "taxAmount": 1.8,
+          "total": 13.8,
+          "isTaxExempt": false,
+          "taxRate": 15
+        }
+      ],
+      "subtotal": 87,
+      "taxRate": 15,
+      "taxAmount": 13.05,
+      "discountAmount": 0,
+      "total": 100.05,
+      "paymentMethod": "multi",
+      "cashAmountPaid": 20,
+      "cardAmountPaid": 80.05,
+      "cashierName": "مدير ببب (Admin)",
+      "id": "inv_1781098255202",
+      "invoiceNo": "INV-20260610-001"
+    }
+  ],
+  "customers": [
+    {
+      "id": "c_1781098297427",
+      "name": "1",
+      "phone": "010101010",
+      "email": "",
+      "address": "",
+      "createdBy": "m"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "s_1781098312156",
+      "name": "52525",
+      "phone": "25205074",
+      "email": "",
+      "address": ""
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp_1781098342097",
+      "title": "كهرباء",
+      "amount": 500,
+      "category": "مرافق (Utilities)",
+      "date": "2026-06-10",
+      "notes": ""
+    },
+    {
+      "id": "exp_1781098358207",
+      "title": "انترنت",
+      "amount": 1000,
+      "category": "مرافق (Utilities)",
+      "date": "2026-06-10",
+      "notes": ""
+    },
+    {
+      "id": "exp_1781098369412",
+      "title": "ايجار",
+      "amount": 5000,
+      "category": "مرافق (Utilities)",
+      "date": "2026-06-10",
+      "notes": ""
+    },
+    {
+      "id": "exp_emp_base_emp_3_1781099237785",
+      "title": "الراتب الأساسي للموظف: محمد الهادي دحمانا",
+      "amount": 3500,
+      "category": "رواتب (Salaries)",
+      "date": "2026-06-10",
+      "notes": "توليد تلقائي | emp_ref: emp_3 | نوع المصروف: الراتب الأساسي"
+    },
+    {
+      "id": "exp_emp_rewards_emp_3_1781099237815",
+      "title": "مكافآت الموظف: محمد الهادي دحمانا",
+      "amount": 50,
+      "category": "رواتب (Salaries)",
+      "date": "2026-06-10",
+      "notes": "توليد تلقائي | emp_ref: emp_3 | نوع المصروف: مكافأة"
+    },
+    {
+      "id": "exp_emp_ot_emp_3_1781099237846",
+      "title": "الأوفرتايم والعمل الإضافي: محمد الهادي دحمانا",
+      "amount": 400,
+      "category": "رواتب (Salaries)",
+      "date": "2026-06-10",
+      "notes": "توليد تلقائي | emp_ref: emp_3 | نوع المصروف: أوفر تايم"
+    },
+    {
+      "id": "exp_emp_ded_emp_3_1781099237871",
+      "title": "خصومات وجزاءات الموظف: محمد الهادي دحمانا",
+      "amount": -100,
+      "category": "رواتب (Salaries)",
+      "date": "2026-06-10",
+      "notes": "توليد تلقائي | emp_ref: emp_3 | نوع المصروف: خصومات وجزاءات"
+    },
+    {
+      "id": "exp_emp_base_emp_2_1781099241155",
+      "title": "الراتب الأساسي للموظف: عبدالرحمن العتيبيا",
+      "amount": 6000,
+      "category": "رواتب (Salaries)",
+      "date": "2026-06-10",
+      "notes": "توليد تلقائي | emp_ref: emp_2 | نوع المصروف: الراتب الأساسي"
+    },
+    {
+      "id": "exp_emp_bonus_emp_2_1781099241181",
+      "title": "البونص والعمولة للموظف: عبدالرحمن العتيبيا",
+      "amount": 452.50125,
+      "category": "رواتب (Salaries)",
+      "date": "2026-06-10",
+      "notes": "توليد تلقائي | emp_ref: emp_2 | نوع المصروف: بونص وعمولات"
+    },
+    {
+      "id": "exp_emp_rewards_emp_2_1781099241207",
+      "title": "مكافآت الموظف: عبدالرحمن العتيبيا",
+      "amount": 200,
+      "category": "رواتب (Salaries)",
+      "date": "2026-06-10",
+      "notes": "توليد تلقائي | emp_ref: emp_2 | نوع المصروف: مكافأة"
+    },
+    {
+      "id": "exp_emp_ot_emp_2_1781099241234",
+      "title": "الأوفرتايم والعمل الإضافي: عبدالرحمن العتيبيا",
+      "amount": 240,
+      "category": "رواتب (Salaries)",
+      "date": "2026-06-10",
+      "notes": "توليد تلقائي | emp_ref: emp_2 | نوع المصروف: أوفر تايم"
+    },
+    {
+      "id": "exp_emp_base_emp_1_1781099242944",
+      "title": "الراتب الأساسي للموظف: سليمان خالد الميرغنيا",
+      "amount": 4500,
+      "category": "رواتب (Salaries)",
+      "date": "2026-06-10",
+      "notes": "توليد تلقائي | emp_ref: emp_1 | نوع المصروف: الراتب الأساسي"
+    },
+    {
+      "id": "exp_emp_bonus_emp_1_1781099242972",
+      "title": "البونص والعمولة للموظف: سليمان خالد الميرغنيا",
+      "amount": 320,
+      "category": "رواتب (Salaries)",
+      "date": "2026-06-10",
+      "notes": "توليد تلقائي | emp_ref: emp_1 | نوع المصروف: بونص وعمولات"
+    },
+    {
+      "id": "exp_emp_rewards_emp_1_1781099242997",
+      "title": "مكافآت الموظف: سليمان خالد الميرغنيا",
+      "amount": 150,
+      "category": "رواتب (Salaries)",
+      "date": "2026-06-10",
+      "notes": "توليد تلقائي | emp_ref: emp_1 | نوع المصروف: مكافأة"
+    },
+    {
+      "id": "exp_emp_ot_emp_1_1781099243022",
+      "title": "الأوفرتايم والعمل الإضافي: سليمان خالد الميرغنيا",
+      "amount": 300,
+      "category": "رواتب (Salaries)",
+      "date": "2026-06-10",
+      "notes": "توليد تلقائي | emp_ref: emp_1 | نوع المصروف: أوفر تايم"
+    },
+    {
+      "id": "exp_emp_ded_emp_1_1781099243049",
+      "title": "خصومات وجزاءات الموظف: سليمان خالد الميرغنيا",
+      "amount": -50,
+      "category": "رواتب (Salaries)",
+      "date": "2026-06-10",
+      "notes": "توليد تلقائي | emp_ref: emp_1 | نوع المصروف: خصومات وجزاءات"
+    }
+  ],
+  "settings": {
+    "storeNameAr": "ببب",
+    "storeNameEn": "ببب",
+    "currencySymbol": "ر.س",
+    "taxPercentage": 15,
+    "receiptHeaderAr": "أهلاً بكم في متجرنا\nالرقم الضريبي: ٣٠٠٠١٢٣٤٥٦٠٠٠٠٣",
+    "receiptHeaderEn": "Welcome to our store\nTax ID: 300012345600003",
+    "receiptFooterAr": "شكراً لزيارتكم، الفاتورة لا يمكن استبدالها بدون فاتورة الطباعة",
+    "receiptFooterEn": "Thank you for shopping! Goods cannot be returned without receipt.",
+    "printSize": "Thermal",
+    "language": "ar",
+    "storeLogo": ""
+  },
+  "customerReturns": [],
+  "systemSettings": {
+    "appNameAr": "Z O F A - E R P",
+    "appNameEn": "Z O F A - E R P",
+    "appLogo": "",
+    "appLogoSize": 42,
+    "developerNameAr": "زوفا (Zofa)",
+    "developerNameEn": "Zofa",
+    "developerPhone": "0500000000",
+    "systemVersion": "V1.2",
+    "programmerPassword": "25252525",
+    "allowDemoReset": true,
+    "footerTextAr": "مستضاف آمن ذاتياً لترابط الإيرادات وإدارة نقاط البيع الذكية",
+    "footerTextEn": "Self-hosted secured point of sale & invoice control enterprise suite",
+    "uiThemeColor": "classic_dark",
+    "uiComponentShape": "rounded_neat",
+    "uiControlsPosition": "right_actions",
+    "activeNotificationSystem": "standard_toast",
+    "notificationSound": "pleasant",
+    "posViewMode": "all_features"
+  }
+}

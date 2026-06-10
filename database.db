@@ -1,0 +1,331 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "role": "admin",
+      "fullName": "مدير النظام (Admin)",
+      "password": "password",
+      "phone": "0501482989",
+      "avatar": "",
+      "permissions": {
+        "allowDashboard": true,
+        "allowPos": true,
+        "allowProducts": true,
+        "allowCustomers": true,
+        "allowExpenses": true,
+        "allowReports": true,
+        "allowSettings": true,
+        "allowUserManagement": true,
+        "allowDiscounts": true
+      }
+    },
+    {
+      "id": "2",
+      "username": "cashier",
+      "role": "cashier",
+      "fullName": "الكاشير (Cashier)",
+      "password": "password",
+      "phone": "0559328412",
+      "avatar": "",
+      "permissions": {
+        "allowDashboard": false,
+        "allowPos": true,
+        "allowProducts": false,
+        "allowCustomers": true,
+        "allowExpenses": false,
+        "allowReports": false,
+        "allowSettings": false,
+        "allowUserManagement": false,
+        "allowDiscounts": true
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "nameAr": "قهوة اسبريسو فاخرة ٢٥٠جرام",
+      "nameEn": "Premium Espresso Coffee 250g",
+      "price": 45,
+      "cost": 25,
+      "barcode": "628100110012",
+      "category": "مشروبات (Drinks)",
+      "quantity": 50,
+      "minQuantity": 10,
+      "image": ""
+    },
+    {
+      "id": "p2",
+      "nameAr": "مياه معدنية طبيعية ٦٠٠مل",
+      "nameEn": "Natural Mineral Water 600ml",
+      "price": 1.5,
+      "cost": 0.5,
+      "barcode": "628100110029",
+      "category": "مشروبات (Drinks)",
+      "quantity": 120,
+      "minQuantity": 30,
+      "image": ""
+    },
+    {
+      "id": "p3",
+      "nameAr": "شوكولاتة الحليب الفاخرة",
+      "nameEn": "Premium Milk Chocolate",
+      "price": 12,
+      "cost": 6,
+      "barcode": "628100110036",
+      "category": "حلويات (Sweets)",
+      "quantity": 8,
+      "minQuantity": 15,
+      "image": ""
+    },
+    {
+      "id": "p4",
+      "nameAr": "شاحن هاتف ذكي سريع 20W",
+      "nameEn": "Smart Fast Charger 20W",
+      "price": 75,
+      "cost": 35,
+      "barcode": "628100110043",
+      "category": "إلكترونيات (Electronics)",
+      "quantity": 25,
+      "minQuantity": 5,
+      "image": ""
+    },
+    {
+      "id": "p5",
+      "nameAr": "سماعة أذن بلوتوث لاسلكية",
+      "nameEn": "Wireless Bluetooth Earbuds",
+      "price": 150,
+      "cost": 80,
+      "barcode": "628100110050",
+      "category": "إلكترونيات (Electronics)",
+      "quantity": 12,
+      "minQuantity": 4,
+      "image": ""
+    },
+    {
+      "id": "p6",
+      "nameAr": "حليب كامل الدسم عضوية ١ لتر",
+      "nameEn": "Organic Full Fat Milk 1L",
+      "price": 8.5,
+      "cost": 5,
+      "barcode": "628100110067",
+      "category": "ألبان (Dairy)",
+      "quantity": 4,
+      "minQuantity": 10,
+      "image": ""
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv1",
+      "invoiceNo": "INV-20260530-001",
+      "date": "2026-05-30T14:30:00.000Z",
+      "items": [
+        {
+          "productId": "p1",
+          "nameAr": "قهوة اسبريسو فاخرة ٢٥٠جرام",
+          "nameEn": "Premium Espresso Coffee 250g",
+          "price": 45,
+          "quantity": 2,
+          "discount": 5,
+          "taxAmount": 12.825,
+          "total": 98.325
+        },
+        {
+          "productId": "p2",
+          "nameAr": "مياه معدنية طبيعية ٦٠٠مل",
+          "nameEn": "Natural Mineral Water 600ml",
+          "price": 1.5,
+          "quantity": 10,
+          "discount": 0,
+          "taxAmount": 2.25,
+          "total": 17.25
+        }
+      ],
+      "subtotal": 105,
+      "taxRate": 15,
+      "taxAmount": 15.08,
+      "discountAmount": 4.5,
+      "total": 115.58,
+      "paymentMethod": "cash",
+      "cashAmountPaid": 120,
+      "cashierName": "الكاشير (Cashier)",
+      "customerName": "أحمد الشهري (Ahmed Al-Shehri)"
+    },
+    {
+      "id": "inv2",
+      "invoiceNo": "INV-20260601-001",
+      "date": "2026-06-01T10:15:00.000Z",
+      "items": [
+        {
+          "productId": "p4",
+          "nameAr": "شاحن هاتف ذكي سريع 20W",
+          "nameEn": "Smart Fast Charger 20W",
+          "price": 75,
+          "quantity": 1,
+          "discount": 0,
+          "taxAmount": 11.25,
+          "total": 86.25
+        }
+      ],
+      "subtotal": 75,
+      "taxRate": 15,
+      "taxAmount": 11.25,
+      "discountAmount": 0,
+      "total": 86.25,
+      "paymentMethod": "card",
+      "cardAmountPaid": 86.25,
+      "cashierName": "الكاشير (Cashier)",
+      "customerName": "سارة القحطاني (Sara Al-Qahtani)"
+    },
+    {
+      "id": "inv3",
+      "invoiceNo": "INV-20260602-001",
+      "date": "2026-06-02T19:40:00.000Z",
+      "items": [
+        {
+          "productId": "p5",
+          "nameAr": "سماعة أذن بلوتوث لاسلكية",
+          "nameEn": "Wireless Bluetooth Earbuds",
+          "price": 150,
+          "quantity": 1,
+          "discount": 10,
+          "taxAmount": 20.25,
+          "total": 155.25
+        }
+      ],
+      "subtotal": 150,
+      "taxRate": 15,
+      "taxAmount": 20.25,
+      "discountAmount": 15,
+      "total": 155.25,
+      "paymentMethod": "multi",
+      "cashAmountPaid": 100,
+      "cardAmountPaid": 55.25,
+      "cashierName": "مدير النظام (Admin)"
+    }
+  ],
+  "customers": [
+    {
+      "id": "c1",
+      "name": "أحمد الشهري (Ahmed Al-Shehri)",
+      "phone": "0501234567",
+      "email": "ahmed@example.com",
+      "address": "الرياض، المملكة العربية السعودية"
+    },
+    {
+      "id": "c2",
+      "name": "سارة القحطاني (Sara Al-Qahtani)",
+      "phone": "0559876543",
+      "email": "sara@example.com",
+      "address": "جدة، المملكة العربية السعودية"
+    },
+    {
+      "id": "c_1780682472476",
+      "name": "ffff",
+      "phone": "0452452",
+      "email": "",
+      "address": "",
+      "createdBy": "m"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "s1",
+      "name": "شركة التوريد الوطنية (National Supply Co)",
+      "phone": "0112223333",
+      "email": "info@national-supply.com",
+      "address": "الرياض، الملز"
+    },
+    {
+      "id": "s2",
+      "name": "موزع الإلكترونيات الحديثة (Modern Electronics)",
+      "phone": "0126667777",
+      "email": "sales@moderndevices.com",
+      "address": "جدة، شارع فلسطين"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "e1",
+      "title": "فاتورة الكهرباء لشهر مايو",
+      "amount": 840,
+      "date": "2026-05-15",
+      "category": "مرافق (Utilities)",
+      "notes": "سداد عن طريق سداد البنكي"
+    },
+    {
+      "id": "e2",
+      "title": "إيجار المحل الشهري",
+      "amount": 3500,
+      "date": "2026-05-01",
+      "category": "إيجار (Rent)",
+      "notes": "الدفعة الخامسة"
+    },
+    {
+      "id": "e3",
+      "title": "شراء ورق طباعة حراري",
+      "amount": 120,
+      "date": "2026-05-20",
+      "category": "أدوات مكتبية (Stationery)",
+      "notes": "عدد ٢ كرتون كامل"
+    },
+    {
+      "id": "e4",
+      "title": "صيانة جهاز التبريد",
+      "amount": 450,
+      "date": "2026-05-25",
+      "category": "صيانة (Maintenance)",
+      "notes": "تعبئة غاز التبريد"
+    }
+  ],
+  "settings": {
+    "storeNameAr": "اسم المتجر",
+    "storeNameEn": "Store Name",
+    "currencySymbol": "ر.س",
+    "taxPercentage": 15,
+    "receiptHeaderAr": "أهلاً بكم في متجرنا\nالرقم الضريبي: ٣٠٠٠١٢٣٤٥٦٠٠٠٠٣",
+    "receiptHeaderEn": "Welcome to our store\nTax ID: 300012345600003",
+    "receiptFooterAr": "شكراً لزيارتكم، الفاتورة لا يمكن استبدالها بدون فاتورة الطباعة",
+    "receiptFooterEn": "Thank you for shopping! Goods cannot be returned without receipt.",
+    "printSize": "Thermal",
+    "language": "ar",
+    "storeLogo": ""
+  },
+  "systemSettings": {
+    "appNameAr": "Z O F A - E R P",
+    "appNameEn": "Z O F A - E R P",
+    "appLogo": "",
+    "appLogoSize": 42,
+    "developerNameAr": "زوفا (Zofa)",
+    "developerNameEn": "Zofa",
+    "developerPhone": "0500000000",
+    "systemVersion": "V1.2",
+    "programmerPassword": "25252525",
+    "allowDemoReset": true,
+    "footerTextAr": "مستضاف آمن ذاتياً لترابط الإيرادات وإدارة نقاط البيع الذكية",
+    "footerTextEn": "Self-hosted secured point of sale & invoice control enterprise suite",
+    "uiThemeColor": "classic_dark",
+    "uiComponentShape": "rounded_neat",
+    "uiControlsPosition": "right_actions",
+    "activeNotificationSystem": "standard_toast",
+    "notificationSound": "pleasant"
+  },
+  "tenants": [
+    {
+      "nameAr": "ببب",
+      "nameEn": "ببب",
+      "adminUsername": "m",
+      "adminPassword": "123",
+      "currencySymbol": "ر.س",
+      "taxPercentage": 15,
+      "logo": "",
+      "subscriptionType": "monthly",
+      "subscriptionEndDate": "2026-07-05",
+      "status": "active",
+      "id": "t_1780682565806",
+      "createdAt": "2026-06-05T18:02:45.806Z"
+    }
+  ],
+  "customerReturns": []
+}
